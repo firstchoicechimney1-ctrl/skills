@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__GoHighLevel",
+      "mcp__Firecrawl",
+      "mcp__Claude_Docs",
+      "Skill",
+      "WebSearch",
+      "WebFetch"
+    ]
+  }
+}
